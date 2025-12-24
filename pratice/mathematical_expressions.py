@@ -1,0 +1,8 @@
+a=int(input("Enter the number :"))
+b=int(input("Enter the number :"))
+c=float(input("Enter teh number in float"))
+d=int(input("Enter teh number "))
+print("the sum of numbers is ", a+b)
+print("the multiplication is ", a*b)
+print("the subtraction is ", d-c)
+print("the division is ", c/d)
